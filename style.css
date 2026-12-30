@@ -1,0 +1,1515 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #102f3a;
+    min-height: 70px;
+    padding: 10px 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links .active {
+    color: #24b5a5;
+    cursor: default;
+}
+
+/* Logo and Brand Name */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 45px;
+    height: 42px;
+    object-fit: cover;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.nav-links a:hover {
+    color: #24b5a5;
+}
+
+/* Search Container */
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 7px;
+    border-radius: 30px;
+    gap: 8px;
+}
+
+/* Search Input */
+.search-container input {
+    width: 240px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 20px;
+}
+
+.search-icon {
+    font-size: 18px;
+}
+
+/* Search and Reset Buttons */
+.search-container button {
+    background-color: #128b83;
+    color: white;
+    border: none;
+    padding: 10px 17px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.search-container button:hover {
+    background-color: #0c6e68;
+}
+
+/* Search Results */
+#searchResults {
+    padding: 25px 3%;
+}
+
+.result-card {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.result-card h2 {
+    margin-bottom: 10px;
+}
+
+.result-card p {
+    line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+
+    nav {
+        justify-content: center;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        padding: 10px 0;
+    }
+
+    .search-container {
+        max-width: 100%;
+    }
+
+    .search-container input {
+        width: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .search-container input {
+        width: 130px;
+    }
+}
+
+
+/* =================================
+   HOMEPAGE BACKGROUND SECTION
+================================= */
+
+.home {
+    width: 100%;
+    min-height: calc(100vh - 70px);
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.40),
+            rgba(0, 0, 0, 0.40)
+        ),
+        url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+    padding: 50px 7%;
+}
+
+
+/* =================================
+   HOMEPAGE INTRODUCTION
+================================= */
+
+.home-content {
+    max-width: 650px;
+    color: white;
+    margin-left: 25px;
+}
+
+.home-content h2 {
+    font-size: 42px;
+    font-weight: bold;
+    line-height: 1.25;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+
+    background-color: rgba(16, 47, 58, 0.75);
+
+    padding: 18px;
+    border-radius: 5px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   BOOK NOW BUTTON
+================================= */
+
+.book-btn {
+    display: inline-block;
+
+    background-color: #128b83;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 14px 30px;
+
+    font-size: 16px;
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background-color: #0c6e68;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   SOCIAL MEDIA ICONS
+================================= */
+
+.social-icons {
+    position: absolute;
+
+    left: 20px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+.social-icons a {
+    color: white;
+
+    font-size: 23px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #24b5a5;
+    transform: scale(1.2);
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 850px) {
+
+    .home {
+        min-height: 80vh;
+        padding: 40px 5%;
+    }
+
+    .home-content {
+        max-width: 550px;
+    }
+
+    .home-content h2 {
+        font-size: 34px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .home {
+        min-height: 75vh;
+        padding: 35px 5%;
+    }
+
+    .home-content {
+        margin-left: 20px;
+    }
+
+    .home-content h2 {
+        font-size: 26px;
+    }
+
+    .home-content p {
+        font-size: 14px;
+        line-height: 1.6;
+        padding: 12px;
+    }
+
+    .social-icons {
+        left: 8px;
+        gap: 20px;
+    }
+
+    .social-icons a {
+        font-size: 18px;
+    }
+
+    .book-btn {
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* =================================
+   FOOTER SECTION
+================================= */
+
+.footer {
+    background-color: #102f3a;
+    color: white;
+    padding: 45px 5% 15px;
+}
+
+
+/* Footer Main Content */
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 35px;
+
+    padding-bottom: 30px;
+}
+
+
+/* Footer Brand */
+
+.footer-brand {
+    max-width: 350px;
+}
+
+.footer-brand h2 {
+    font-size: 24px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #d0dadd;
+}
+
+
+/* Footer Quick Links */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #d0dadd;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #24b5a5;
+}
+
+
+/* Footer Social Icons */
+
+.footer-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.footer-icons a {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #128b83;
+    color: white;
+
+    border-radius: 50%;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.footer-icons a:hover {
+    background-color: #24b5a5;
+    transform: translateY(-4px);
+}
+
+
+/* Footer Bottom */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+    text-align: center;
+    padding-top: 18px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #d0dadd;
+}
+
+
+/* Responsive Footer */
+
+@media (max-width: 600px) {
+
+    .footer {
+        padding: 35px 7% 15px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        max-width: 100%;
+    }
+
+}
+
+
+/* =====================================
+   ABOUT US HERO SECTION
+===================================== */
+
+.about-hero {
+
+    min-height: 300px;
+
+    background-image:
+    linear-gradient(
+        rgba(16, 47, 58, 0.65),
+        rgba(16, 47, 58, 0.65)
+    ),
+    url("./images/about-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 40px 20px;
+
+    color: white;
+
+}
+
+.about-hero-content h2 {
+
+    font-size: 38px;
+    margin-bottom: 15px;
+
+}
+
+.about-hero-content p {
+
+    font-size: 17px;
+    line-height: 1.6;
+
+}
+
+
+/* =====================================
+   COMPANY INFORMATION
+===================================== */
+
+.about-company {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 45px;
+
+    padding: 65px 7%;
+
+    background-color: #ffffff;
+
+}
+
+.company-image {
+
+    flex: 1;
+
+}
+
+.company-image img {
+
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+}
+
+.company-info {
+
+    flex: 1;
+
+}
+
+.company-info h2 {
+
+    color: #102f3a;
+    font-size: 30px;
+
+    margin-bottom: 20px;
+
+}
+
+.company-info p {
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #555;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =====================================
+   MISSION AND VISION
+===================================== */
+
+.mission-vision {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    padding: 55px 7%;
+
+    background-color: #f2f6f7;
+
+}
+
+.mission-box,
+.vision-box {
+
+    flex: 1;
+
+    background-color: white;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+
+}
+
+.mission-box i,
+.vision-box i {
+
+    font-size: 38px;
+
+    color: #128b83;
+
+    margin-bottom: 18px;
+
+}
+
+.mission-box h2,
+.vision-box h2 {
+
+    color: #102f3a;
+
+    margin-bottom: 15px;
+
+}
+
+.mission-box p,
+.vision-box p {
+
+    color: #555;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================
+   OUR SERVICES
+===================================== */
+
+.services {
+
+    padding: 65px 7%;
+
+    text-align: center;
+
+    background-color: white;
+
+}
+
+.services > h2,
+.team-section > h2 {
+
+    color: #102f3a;
+
+    font-size: 30px;
+
+    margin-bottom: 12px;
+
+}
+
+.section-intro {
+
+    color: #666;
+
+    font-size: 15px;
+
+    margin-bottom: 35px;
+
+}
+
+.service-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+}
+
+.service-card {
+
+    flex: 1;
+
+    min-width: 220px;
+
+    max-width: 350px;
+
+    padding: 30px 20px;
+
+    background-color: #f2f6f7;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+
+}
+
+.service-card:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.service-card i {
+
+    color: #128b83;
+
+    font-size: 38px;
+
+    margin-bottom: 20px;
+
+}
+
+.service-card h3 {
+
+    color: #102f3a;
+
+    margin-bottom: 15px;
+
+}
+
+.service-card p {
+
+    color: #666;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================
+   MEET OUR TEAM
+===================================== */
+
+.team-section {
+
+    background-color: #f2f6f7;
+
+    padding: 65px 7%;
+
+    text-align: center;
+
+}
+
+.team-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+}
+
+.team-card {
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+}
+
+.team-card:hover {
+
+    transform: translateY(-6px);
+
+}
+
+.team-card img {
+
+    width: 130px;
+    height: 130px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    margin-bottom: 18px;
+
+    border: 4px solid #128b83;
+
+}
+
+.team-card h3 {
+
+    color: #102f3a;
+
+    font-size: 18px;
+
+    margin-bottom: 8px;
+
+}
+
+.team-role {
+
+    color: #128b83;
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    margin-bottom: 12px;
+
+}
+
+.team-description {
+
+    color: #666;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =====================================
+   CALL TO ACTION
+===================================== */
+
+.about-cta {
+
+    background-color: #102f3a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 55px 20px;
+
+}
+
+.about-cta h2 {
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+
+}
+
+.about-cta p {
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+
+    line-height: 1.7;
+
+}
+
+.explore-btn {
+
+    display: inline-block;
+
+    background-color: #128b83;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 13px 25px;
+
+    border-radius: 5px;
+
+    transition: 0.3s;
+
+}
+
+.explore-btn:hover {
+
+    background-color: #24b5a5;
+
+}
+
+
+/* =====================================
+   ABOUT PAGE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .team-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .about-company {
+
+        gap: 25px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .about-hero-content h2 {
+
+        font-size: 27px;
+
+    }
+
+    .about-company {
+
+        flex-direction: column;
+
+        padding: 40px 5%;
+
+    }
+
+    .company-image img {
+
+        height: 250px;
+
+    }
+
+    .mission-vision {
+
+        flex-direction: column;
+
+        padding: 40px 5%;
+
+    }
+
+    .team-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .services {
+
+        padding: 45px 5%;
+
+    }
+
+    .about-cta h2 {
+
+        font-size: 24px;
+
+    }
+
+}
+
+
+/* =====================================
+   CONTACT HERO SECTION
+===================================== */
+
+.contact-hero {
+
+    min-height: 280px;
+
+    background-image:
+    linear-gradient(
+        rgba(16, 47, 58, 0.70),
+        rgba(16, 47, 58, 0.70)
+    ),
+    url("./images/contact-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 40px 20px;
+
+    color: white;
+
+}
+
+.contact-hero-content h2 {
+
+    font-size: 38px;
+    margin-bottom: 15px;
+
+}
+
+.contact-hero-content p {
+
+    font-size: 17px;
+    line-height: 1.7;
+
+    max-width: 650px;
+
+}
+
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+.contact-section {
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: 50px;
+
+    padding: 65px 7%;
+
+    background-color: #f5f5f5;
+
+}
+
+
+/* =====================================
+   CONTACT INFORMATION
+===================================== */
+
+.contact-info {
+
+    flex: 1;
+    max-width: 450px;
+
+}
+
+.contact-info h2 {
+
+    color: #102f3a;
+    font-size: 28px;
+
+    margin-bottom: 15px;
+
+}
+
+.contact-info > p {
+
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+
+}
+
+.contact-detail {
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+}
+
+.contact-detail i {
+
+    font-size: 23px;
+    color: #128b83;
+
+}
+
+.contact-detail h3 {
+
+    color: #102f3a;
+    font-size: 16px;
+
+    margin-bottom: 5px;
+
+}
+
+.contact-detail p {
+
+    color: #666;
+    font-size: 14px;
+
+}
+
+
+/* =====================================
+   CONTACT SOCIAL MEDIA
+===================================== */
+
+.contact-social {
+
+    margin-top: 30px;
+
+}
+
+.contact-social h3 {
+
+    color: #102f3a;
+    margin-bottom: 15px;
+
+}
+
+.contact-social a {
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    background-color: #128b83;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 50%;
+
+    margin-right: 10px;
+
+    transition: 0.3s;
+
+}
+
+.contact-social a:hover {
+
+    background-color: #102f3a;
+
+    transform: translateY(-4px);
+
+}
+
+
+/* =====================================
+   CONTACT FORM CONTAINER
+===================================== */
+
+.contact-form-container {
+
+    flex: 1;
+
+    max-width: 550px;
+
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+
+}
+
+.contact-form-container h2 {
+
+    color: #102f3a;
+    font-size: 25px;
+
+    margin-bottom: 12px;
+
+}
+
+.contact-form-container > p {
+
+    color: #666;
+    font-size: 14px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =====================================
+   CONTACT FORM INPUTS
+===================================== */
+
+#contactForm {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+#contactForm label {
+
+    color: #102f3a;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+}
+
+#contactForm input,
+#contactForm textarea {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    outline: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    margin-bottom: 20px;
+
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+
+    border-color: #128b83;
+
+    box-shadow: 0 0 4px rgba(18,139,131,0.3);
+
+}
+
+#contactForm textarea {
+
+    resize: vertical;
+
+}
+
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+#contactForm button {
+
+    background-color: #128b83;
+
+    color: white;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 5px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+#contactForm button:hover {
+
+    background-color: #0c6e68;
+
+}
+
+
+/* =====================================
+   FORM FEEDBACK MESSAGE
+===================================== */
+
+#formMessage {
+
+    margin-top: 15px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =====================================
+   CONTACT PAGE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 850px) {
+
+    .contact-section {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        padding: 45px 5%;
+
+    }
+
+    .contact-info,
+    .contact-form-container {
+
+        width: 100%;
+        max-width: 600px;
+
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .contact-hero-content h2 {
+
+        font-size: 28px;
+
+    }
+
+    .contact-hero-content p {
+
+        font-size: 14px;
+
+    }
+
+    .contact-form-container {
+
+        padding: 22px;
+
+    }
+
+    .contact-form-container h2 {
+
+        font-size: 22px;
+
+    }
+
+}
+
+
+/* ==========================================
+   TRAVEL RECOMMENDATION RESULTS
+========================================== */
+
+#searchResults {
+    width: 100%;
+    padding: 40px 5%;
+    background-color: #f5f5f5;
+}
+
+#searchResults h2 {
+    text-align: center;
+    color: #102f3a;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   CSS GRID LAYOUT
+========================================== */
+
+.results-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    width: 100%;
+}
+
+
+/* ==========================================
+   RECOMMENDATION CARDS
+========================================== */
+
+.recommendation-card {
+    background-color: #ffffff;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+
+    transition: transform 0.3s ease;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ==========================================
+   RECOMMENDATION IMAGES
+========================================== */
+
+.recommendation-card img {
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* ==========================================
+   RECOMMENDATION TEXT
+========================================== */
+
+.recommendation-card h3 {
+    color: #102f3a;
+
+    font-size: 20px;
+
+    margin: 15px;
+}
+
+.recommendation-card p {
+    color: #555555;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    margin: 0 15px 15px;
+
+    flex-grow: 1;
+}
+
+.recommendation-card span {
+    display: block;
+
+    color: #128b83;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin: 0 15px 20px;
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 900px) {
+
+    .results-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 600px) {
+
+    #searchResults {
+        padding: 30px 4%;
+    }
+
+    #searchResults h2 {
+        font-size: 23px;
+    }
+
+    .results-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Hide search results section when empty */
+#searchResults:empty {
+    display: none;
+}
+
+/* Display search results only when populated */
+#searchResults:not(:empty) {
+    display: block;
+}
